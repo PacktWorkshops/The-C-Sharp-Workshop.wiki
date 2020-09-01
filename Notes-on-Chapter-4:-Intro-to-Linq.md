@@ -1,0 +1,15 @@
+
+# Chapter04.Inventory [Inventory.cs](https://github.com/PacktWorkshops/The-C-Sharp-Workshop/blob/master/Chapter04/Inventory.cs#L7)
+## Methods
+- IEnumerable\<Product\> [GetRandomProducts](https://github.com/PacktWorkshops/The-C-Sharp-Workshop/blob/master/Chapter04/Inventory.cs#L32)
+ (int count)
+- IEnumerable\<OrderProduct\> [GetRandomOrderProducts](https://github.com/PacktWorkshops/The-C-Sharp-Workshop/blob/master/Chapter04/Inventory.cs#L68)
+ (int minCount, int maxCount)
+- void [ShowOrderedProductsWhere](https://github.com/PacktWorkshops/The-C-Sharp-Workshop/blob/master/Chapter04/Inventory.cs#L95)
+ (IEnumerable<Product> products, Func<Product, bool> predicate, Func<Product, T> orderBy)
+- void [ShowInventoryValue](https://github.com/PacktWorkshops/The-C-Sharp-Workshop/blob/master/Chapter04/Inventory.cs#L104)
+ (IEnumerable<Product> products)
+- void [ShowHighAndLowMargins](https://github.com/PacktWorkshops/The-C-Sharp-Workshop/blob/master/Chapter04/Inventory.cs#L110)
+ (IEnumerable<Product> products)
+- void [OrderByHighestAndLowest](https://github.com/PacktWorkshops/The-C-Sharp-Workshop/blob/master/Chapter04/Inventory.cs#L135)
+ (IEnumerable<Product> products)
